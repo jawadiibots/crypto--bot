@@ -1,0 +1,3 @@
+python-telegram-bot==20.5
+tradingview_ta>=3.3.0
+gunicorn
